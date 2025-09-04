@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+@import "tailwindcss";
+
+@theme {
+    --color-theme: #bb3dff;
+    --color-primary: #f7e2fb;
+    --color-secondary: #132238;
+}
+
+
+body {
+    font-family: "Inter", sans-serif;
+}
